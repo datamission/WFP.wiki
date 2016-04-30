@@ -10,10 +10,10 @@ General info about mVAM is in https://resources.vam.wfp.org/taxonomy/term/33 and
 
 VAM data: http://vam.wfp.org/. 
 
-#Different other pages
-For the datasets, see datasets page [Datasets page](https://github.com/datamission/WFP/wiki/Datasets-wiki-page)
+##Different other pages
+For the datasets, see [[Datasets page|Datasets wiki page]].
 
-For the different issues to tackle, see page with issues
+For the different issues to tackle, see page with info on [[business issues|Business issues wiki page]] the mVAM has.
 
 
 
