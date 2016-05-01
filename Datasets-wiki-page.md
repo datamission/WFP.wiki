@@ -1,8 +1,12 @@
 # WFP Datasets
 
-Both VAM and mVAM collect data
+Both VAM and mVAM collect data. mVAM is through the mobile phone, so 
 
-Info about the different indicators is on a different page TODO
+Info about the different indicators (rCSI and FCS) is below, should this be moved to a different page? 
+
+**Coping strategies index (CSI)** – A quick and simple indicator of household food insecurity behaviour that reveals how households manage or cope with shortfalls in food consumption. Two CSI have been proposed in the literature: a context-specific CSI and a reduced CSI. While the first is based on a series of context-specific strategies and contextspecific severity scores, the second always relies on the same short list of (five) coping strategies and the same severity weights.)
+
+The **“Food consumption score” (FCS)** is a score calculated using the frequency of consumption of different food groups consumed by a household during the 7 days before the survey. (‘how many days in the last 7 days did your household eat xx?’). There are standard weights for each of the food groups that comprise the food consumption score. More info is in https://www.wfp.org/content/meta-data-food-consumption-score-fcs-indicator. Range is between 0 and 112. The standard thresholds are </=21 FCS (poor consumption), 21.5 to 35 (borderline consumption), >35 (acceptable consumption).
 
 ##Food prizes
 
