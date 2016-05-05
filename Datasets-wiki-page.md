@@ -1,6 +1,9 @@
+For each dataset we will provide name, location, size, encoding, availability of an API, timescale, etc. 
+**Will we do this in the wiki, or in the README.md of each directory**
+
 # WFP Datasets
 
-Both VAM and mVAM collect data. mVAM is through the mobile phone, so 
+Both VAM and mVAM collect data. mVAM is through the mobile phone, so ...
 
 Info about the different indicators (rCSI and FCS) is below, should this be moved to a different page? 
 
@@ -21,5 +24,8 @@ Note that for the survey dataset you need to sign an NDA. The location of that d
 
 #Other datasets
 
-Other datasets might be useful, see ...
+Other datasets might be useful, see GDELT
+IFPRI
+Aid (e.g. IATI)
+FAO datasets (as reviewed by Mattia)
 
