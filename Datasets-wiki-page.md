@@ -1,5 +1,5 @@
 For each dataset we will provide name, location, size, encoding, availability of an API, timescale, etc. 
-**Will we do this in the wiki, or in the README.md of each directory**
+We will do this in the wiki (rather than in the README.md of each directory) because the wiki is easier to edit. I think that the README.md should contain info about the scripts in the directory.
 
 # WFP Datasets
 
@@ -27,5 +27,5 @@ Note that for the survey dataset you need to sign an NDA. The location of that d
 Other datasets might be useful, see GDELT
 IFPRI
 Aid (e.g. IATI)
-FAO datasets (as reviewed by Mattia)
+FAO datasets
 
