@@ -13,11 +13,17 @@ The **“Food consumption score” (FCS)** is a score calculated using the frequ
 
 ##Food prices
 
-They gather lots of data about the market prices in different markets, see http://foodprices.vam.wfp.org/Default.aspx. 
-Food prices can be downloaded from http://vam.wfp.org/sites/data/WFPVAM_FoodPrices.csv
-Food prices per month per market per category.
+They gather lots of data about the market prices in different markets
+* location: http://vam.wfp.org/sites/data/WFPVAM_FoodPrices.csv
+* size: over 600k lines. Food price per month per makret per category
+* type: CSV
+* encoding:
+* timescale: from ... until ...
+* Extra info: note that sometimes you have different sources of prices for a single country
+* Columns requiring further explanation: None
+* Location of scripts: https://github.com/datamission/WFP/tree/master/Datasets/WFP-Food-Prices
+Note that this can already be visualised at http://foodprices.vam.wfp.org/Default.aspx. 
 
-Scripts to analyse this dataset will be put at https://github.com/datamission/WFP/tree/master/Datasets/WFP-Food-Prices
 
 ## Survey data
 
