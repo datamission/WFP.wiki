@@ -5,16 +5,36 @@ We will do this in the wiki (rather than in the README.md of each directory) bec
 
 Both VAM and mVAM collect data. 
 
-Info about acronyms used is in the (list of acronyms)[https://github.com/datamission/WFP/wiki/List-of-Acronyms]
+Info about acronyms used is in the [list of acronyms](https://github.com/datamission/WFP/wiki/List-of-Acronyms). That page also contains more info about rCSI, FCS, etc.
 
 ##VAM data:
+The VAM website contains info per country. Luckily the info is aggregated to three big files, viz.
+
+###Coping Strategy Index
+https://github.com/datamission/WFP/tree/master/Datasets/WFP-Coping-Strategy-Index
+TODO: add info here
+
+###Food Consumption Score
+https://github.com/datamission/WFP/tree/master/Datasets/WFP-Food-Consumption-Score
+TODO: add info here
+
+### Income activities
+https://github.com/datamission/WFP/tree/master/Datasets/WFP-Income-Activies
+TODO: add info here
 
 ##mVAM data
-can be found in 
+Can be found in 
+Because mVAM is more recent, this just contains data from 2015 onwards. 
+
+https://github.com/datamission/WFP/tree/master/Datasets/WFP-mVAM-CSI-FCS-Prices
+
+### Survey data
+
+Note that for the survey dataset you need to sign an NDA. The location of that dataset will only be given to you after you sign it. Ask an organiser for more info!
 
 ##Food prices
 
-They gather lots of data about the market prices in different markets
+WFP gather lots of data about the market prices in different markets:
 * location: http://vam.wfp.org/sites/data/WFPVAM_FoodPrices.csv
 * size: over 600k lines. Food price per month per market per category
 * type: CSV
@@ -27,14 +47,11 @@ They gather lots of data about the market prices in different markets
 Note that this can already be visualised at http://foodprices.vam.wfp.org/Default.aspx. 
 This data is used to issue alert when certain food prices spike. This is doen with ALPS (Alert for Price Spikes), see [this](https://resources.vam.wfp.org/node/80) technical note for more info.
 
-## Survey data
-
-Note that for the survey dataset you need to sign an NDA. The location of that dataset will only be given to you after you sign it. Ask an organiser for more info!
-
 #Other datasets
 
-Other datasets might be useful, see GDELT
-IFPRI
-Aid (e.g. IATI)
-FAO datasets
+Other datasets might be useful, see
+- GDELT
+- IFPRI
+- Aid (e.g. IATI)
+- FAO datasets
 
