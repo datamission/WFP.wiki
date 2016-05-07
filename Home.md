@@ -1,8 +1,6 @@
-Welcome to the WFP wiki!
+This wiki is for the Hackathon which will be held on the 14th of May in Amsterdam, see [link](http://www.datamission.nl/un-world-food-program-hackathon/).
 
-For the Hackathon which will be held on the 14th of May in Amsterdam, see [link](http://www.datamission.nl/un-world-food-program-hackathon/)
-
-Will contain info about the datasets, the business issues and more!
+Contains info about the datasets, the business issues and more!
 
 ##General info about WFP, mVAM & VAM
 
@@ -10,10 +8,9 @@ Will contain info about the datasets, the business issues and more!
 
 General info about mVAM is in https://resources.vam.wfp.org/taxonomy/term/33 and http://vam.wfp.org/sites/mvam_monitoring/. 
 
+Many acronyms are used in the WFP, see [list](https://github.com/datamission/WFP/wiki/List-of-Acronyms) for short explanation of some of them
 
-TODO: add list of acronyms used, including IDP (internally displaced persons)
-
-##Different other pages
+##Other pages
 For the datasets, see [[Datasets page|Datasets wiki page]].
 
 For the different issues to tackle, see page with info on [[business issues|Business issues wiki page]] the mVAM has.
