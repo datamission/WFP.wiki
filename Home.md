@@ -4,7 +4,9 @@ Contains info about the datasets, the business issues and more!
 
 ##General info about WFP, mVAM & VAM
 
-[VAM](http://vam.wfp.org) is the team within the World Food Programme which does _Vulnerability Analysis and Mapping_, i.e. checking the food situation in vulnerable countries. They usually do surveys door-to-door. The mVAM team for which we do the hackathon uses mobile phones to do the surveys, which allows them to hold much more frequent surveys. 
+[VAM](http://vam.wfp.org) is the team within the World Food Programme which does _Vulnerability Analysis and Mapping_, i.e. checking the food situation in vulnerable countries. They usually do surveys door-to-door. See [this](http://documents.wfp.org/stellent/groups/public/documents/communications/wfp252355.pdf) pdf for more info about VAM.
+
+The mVAM team for which we do the hackathon uses mobile phones to do the surveys, which allows them to hold much more frequent surveys. 
 
 General info about mVAM is in https://resources.vam.wfp.org/taxonomy/term/33 and http://vam.wfp.org/sites/mvam_monitoring/. 
 
