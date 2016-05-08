@@ -72,7 +72,27 @@ for each month from 2010 to 2016)
 * Location of scripts: https://github.com/datamission/WFP/tree/master/Datasets/GDELT
 
 
-- IFPRI
-- Aid (e.g. IATI)
-- FAO datasets
+## IFPRI
 
+## Aid (e.g. IATI)
+
+
+## FAO datasets
+
+FAO gathers a large number of datasets on food, agriculture, and trade. http://faostat3.fao.org/download/D/FS/E
+
+We suggest to focus on the Food security database and the Livestock database
+
+* location: CSV can be downloaded from http://faostat3.fao.org/download/D/FS/E and http://faostat3.fao.org/download/Q/QL/E
+
+* size: ~1Mb. each row contains country, item, year, and value. description of columns here https://github.com/datamission/WFP/tree/master/Datasets/FAO/
+
+* type: CSV
+
+* encoding: UTF-8, no BOM
+
+* timescale: depending on dataset, from 1960 to 2015
+
+* Columns requiring further explanation: None
+
+* Location of scripts: https://github.com/datamission/WFP/blob/master/Datasets/FAO/FAO.ipynb
