@@ -50,7 +50,28 @@ This data is used to issue alert when certain food prices spike. This is doen wi
 #Other datasets
 
 Other datasets might be useful, see
-- GDELT
+
+
+## GDELT
+
+GDELT gather events around the world, divided into different categories, such as 'protest', 'appeal for humanitarian aid', 'engage in mass expulsion', etc (full list here http://gdeltproject.org/data/lookups/CAMEO.eventcodes.txt)
+
+* location: since obtaining data requires registering to google cloud first and querying in SQL, we gathered monthly data for Sierra Leone in long form https://github.com/datamission/WFP/tree/master/Datasets/GDELT/raw_data and in pivot tables here https://github.com/datamission/WFP/tree/master/Datasets/GDELT/clean_data
+
+* size: long form tables: 5217 rows (each row contains month, event code, numberof events), row table: 221 lines (each row contains event code, event description, and event counts
+for each month from 2010 to 2016)
+
+* type: CSV
+
+* encoding: UTF-8, no BOM
+
+* timescale: from 2010 until now
+
+* Columns requiring further explanation: None
+
+* Location of scripts: https://github.com/datamission/WFP/tree/master/Datasets/GDELT
+
+
 - IFPRI
 - Aid (e.g. IATI)
 - FAO datasets
