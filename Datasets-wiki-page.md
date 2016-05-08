@@ -16,7 +16,16 @@ TODO: add info here
 
 ###Food Consumption Score
 https://github.com/datamission/WFP/tree/master/Datasets/WFP-Food-Consumption-Score
-TODO: add info here
+
+Contains info on the FCS per country per month, sometimes per province. See [here](https://github.com/datamission/WFP/wiki/List-of-Acronyms) for info about FCS.
+
+* location: https://data.hdx.rwlabs.org/dataset/food-consumption-score-fcs
+* size: less than 1k lines. Food price per month per market per category
+* type: CSV
+* encoding: ANSI
+* timescale: from 2009 until 2015 (depending on country)
+* Columns requiring further explanation: None
+* Location of scripts: https://github.com/datamission/WFP/tree/master/Datasets/WFP-Food-Consumption-Score
 
 ### Income activities
 Not a very important dataset, contains info on who works in which sector in a country. See https://github.com/datamission/WFP/tree/master/Datasets/WFP-Income-Activies for a bit more info.
