@@ -19,14 +19,13 @@ https://github.com/datamission/WFP/tree/master/Datasets/WFP-Food-Consumption-Sco
 TODO: add info here
 
 ### Income activities
-https://github.com/datamission/WFP/tree/master/Datasets/WFP-Income-Activies
-TODO: add info here
+Not a very important dataset, contains info on who works in which sector in a country. See https://github.com/datamission/WFP/tree/master/Datasets/WFP-Income-Activies for a bit more info.
 
 ##mVAM data
-Can be found in 
+Can be found in http://vam.wfp.org/sites/mvam_monitoring/ (click on Databank). 
 Because mVAM is more recent, this just contains data from 2015 onwards. 
 
-https://github.com/datamission/WFP/tree/master/Datasets/WFP-mVAM-CSI-FCS-Prices
+See https://github.com/datamission/WFP/tree/master/Datasets/WFP-mVAM-CSI-FCS-Prices for more info.
 
 ### Survey data
 
@@ -49,7 +48,7 @@ This data is used to issue alert when certain food prices spike. This is doen wi
 
 #Other datasets
 
-Other datasets might be useful, see
+Other datasets might be useful, e.g. 
 
 
 ## GDELT
