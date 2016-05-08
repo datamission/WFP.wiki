@@ -12,15 +12,25 @@ The VAM website contains info per country. Luckily the info is aggregated to thr
 
 ###Coping Strategy Index
 https://github.com/datamission/WFP/tree/master/Datasets/WFP-Coping-Strategy-Index
-TODO: add info here
+Contains info on the CSI per country per month, sometimes per province. *Note usually just
+data about one month for each country.* 
+See [here](https://github.com/datamission/WFP/wiki/List-of-Acronyms) for info about CSI.
+
+* location: https://data.hdx.rwlabs.org/dataset/coping-strategy-index-csi
+* size: less than 1k lines. Coping Strategy Index per month per province
+* type: CSV
+* encoding: ANSI
+* timescale: from 2007 until 2013 (depending on country)
+* Location of scripts: https://github.com/datamission/WFP/tree/master/Datasets/WFP-Coping-Strategy-Index
 
 ###Food Consumption Score
 https://github.com/datamission/WFP/tree/master/Datasets/WFP-Food-Consumption-Score
 
-Contains info on the FCS per country per month, sometimes per province. See [here](https://github.com/datamission/WFP/wiki/List-of-Acronyms) for info about FCS.
+Contains info on the FCS per country per month, sometimes per province. *Note usually just
+data about one month for each country.* See [here](https://github.com/datamission/WFP/wiki/List-of-Acronyms) for info about FCS.
 
 * location: https://data.hdx.rwlabs.org/dataset/food-consumption-score-fcs
-* size: less than 1k lines. Food price per month per market per category
+* size: less than 1k lines. Food Consumption Score per month per province
 * type: CSV
 * encoding: ANSI
 * timescale: from 2009 until 2015 (depending on country)
@@ -65,20 +75,13 @@ Other datasets might be useful, e.g.
 GDELT gather events around the world, divided into different categories, such as 'protest', 'appeal for humanitarian aid', 'engage in mass expulsion', etc (full list here http://gdeltproject.org/data/lookups/CAMEO.eventcodes.txt)
 
 * location: since obtaining data requires registering to google cloud first and querying in SQL, we gathered monthly data for Sierra Leone in long form https://github.com/datamission/WFP/tree/master/Datasets/GDELT/raw_data and in pivot tables here https://github.com/datamission/WFP/tree/master/Datasets/GDELT/clean_data
-
 * size: long form tables: 5217 rows (each row contains month, event code, numberof events), row table: 221 lines (each row contains event code, event description, and event counts
 for each month from 2010 to 2016)
-
 * type: CSV
-
 * encoding: UTF-8, no BOM
-
 * timescale: from 2010 until now
-
 * Columns requiring further explanation: None
-
 * Location of scripts: https://github.com/datamission/WFP/tree/master/Datasets/GDELT
-
 
 ## IFPRI
 
@@ -89,18 +92,12 @@ for each month from 2010 to 2016)
 
 FAO gathers a large number of datasets on food, agriculture, and trade. http://faostat3.fao.org/download/D/FS/E
 
-We suggest to focus on the Food security database and the Livestock database
+We suggest to focus on the Food security database and the Livestock database.
 
 * location: CSV can be downloaded from http://faostat3.fao.org/download/D/FS/E and http://faostat3.fao.org/download/Q/QL/E
-
 * size: ~1Mb. each row contains country, item, year, and value. description of columns here https://github.com/datamission/WFP/tree/master/Datasets/FAO/
-
 * type: CSV
-
 * encoding: UTF-8, no BOM
-
 * timescale: depending on dataset, from 1960 to 2015
-
 * Columns requiring further explanation: None
-
 * Location of scripts: https://github.com/datamission/WFP/blob/master/Datasets/FAO/FAO.ipynb
