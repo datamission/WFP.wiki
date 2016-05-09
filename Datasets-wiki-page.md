@@ -101,3 +101,8 @@ We suggest to focus on the Food security database and the Livestock database.
 * timescale: depending on dataset, from 1960 to 2015
 * Columns requiring further explanation: None
 * Location of scripts: https://github.com/datamission/WFP/blob/master/Datasets/FAO/FAO.ipynb
+
+## Geographic resources (shapefiles)
+I will fill this tonight (Mattia) with links to shapefiles of Yemen and Sierra Leone, and with a small script for reading them / plotting them in python. Does anybody know how to do it in R?
+
+
