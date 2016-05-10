@@ -103,6 +103,16 @@ We suggest to focus on the Food security database and the Livestock database.
 * Location of scripts: https://github.com/datamission/WFP/blob/master/Datasets/FAO/FAO.ipynb
 
 ## Geographic resources (shapefiles)
+
+Contours of administrative boundaries are available here
+
+Yemen:
+http://geonode.wfp.org/layers/geonode%3Ayem_bnd_adm2
+
+Sierra Leone:
+
+
 I will fill this tonight (Mattia) with links to shapefiles of Yemen and Sierra Leone, and with a small script for reading them / plotting them in python. Does anybody know how to do it in R?
+
 
 
