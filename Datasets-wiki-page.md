@@ -110,9 +110,12 @@ Yemen:
 http://geonode.wfp.org/layers/geonode%3Ayem_bnd_adm2
 
 Sierra Leone:
+http://geonode.wfp.org/layers/?limit=10&offset=0&title__icontains=Sierra%20Leone,%20Administrative%20Boundaries,%20December%202014
+(at the moment this link from WFP is not working, can be replaced with https://www.arcgis.com/home/item.html?id=9c333de1a58041319daecdaf16f7392f but I need to check if they are the same subdivisions) 
 
+A very easy tutorial for plotting shapefiles within python is
+http://basemaptutorial.readthedocs.io/en/latest/shapefile.html
+(you'll need the mpl-toolkits module)
 
-I will fill this tonight (Mattia) with links to shapefiles of Yemen and Sierra Leone, and with a small script for reading them / plotting them in python. Does anybody know how to do it in R?
-
-
-
+Likewise, in R:
+http://www.r-bloggers.com/shapefiles-in-r/
