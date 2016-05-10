@@ -102,7 +102,7 @@ We suggest to focus on the Food security database and the Livestock database.
 * Columns requiring further explanation: None
 * Location of scripts: https://github.com/datamission/WFP/blob/master/Datasets/FAO/FAO.ipynb
 
-## Geographic resources (shapefiles)
+## Geographical resources (shapefiles)
 
 Contours of administrative boundaries are available here
 
