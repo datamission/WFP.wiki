@@ -1,5 +1,4 @@
-For each dataset we will provide name, location, size, encoding, availability of an API, timescale, etc. 
-We will do this in the wiki (rather than in the README.md of each directory) because the wiki is easier to edit. I think that the README.md should contain info about the scripts in the directory.
+This page contains for some relevant datasets the name, location, size, encoding, availability of an API, timescale, etc. Also contains links to scripts to read the datasets. 
 
 # WFP Datasets
 
@@ -8,29 +7,26 @@ Both VAM and mVAM collect data.
 Info about acronyms used is in the [list of acronyms](https://github.com/datamission/WFP/wiki/List-of-Acronyms). That page also contains more info about rCSI, FCS, etc.
 
 ##VAM data:
-The VAM website contains info per country. Luckily the info is aggregated to three big files, viz.
+The VAM website contains info per country. Luckily the info is aggregated to three big files, viz.:
 
 ###Coping Strategy Index
-https://github.com/datamission/WFP/tree/master/Datasets/WFP-Coping-Strategy-Index
-Contains info on the CSI per country per month, sometimes per province. *Note usually just
-data about one month for each country.* 
+Contains info on the CSI per country per month, sometimes per province. *Note usually only
+data on one month for each country.* 
 See [here](https://github.com/datamission/WFP/wiki/List-of-Acronyms) for info about CSI.
 
 * location: https://data.hdx.rwlabs.org/dataset/coping-strategy-index-csi
-* size: less than 1k lines. Coping Strategy Index per month per province
+* size: less than 1k lines. Coping Strategy Index per month per province.
 * type: CSV
 * encoding: ANSI
 * timescale: from 2007 until 2013 (depending on country)
 * Location of scripts: https://github.com/datamission/WFP/tree/master/Datasets/WFP-Coping-Strategy-Index
 
 ###Food Consumption Score
-https://github.com/datamission/WFP/tree/master/Datasets/WFP-Food-Consumption-Score
-
-Contains info on the FCS per country per month, sometimes per province. *Note usually just
-data about one month for each country.* See [here](https://github.com/datamission/WFP/wiki/List-of-Acronyms) for info about FCS.
+Contains info on the FCS per country per month, sometimes per province. *Note usually only
+data on one month for each country.* See [here](https://github.com/datamission/WFP/wiki/List-of-Acronyms) for info about FCS.
 
 * location: https://data.hdx.rwlabs.org/dataset/food-consumption-score-fcs
-* size: less than 1k lines. Food Consumption Score per month per province
+* size: less than 1k lines. Food Consumption Score per month per province.
 * type: CSV
 * encoding: ANSI
 * timescale: from 2009 until 2015 (depending on country)
@@ -41,14 +37,16 @@ data about one month for each country.* See [here](https://github.com/datamissio
 Not a very important dataset, contains info on who works in which sector in a country. See https://github.com/datamission/WFP/tree/master/Datasets/WFP-Income-Activies for a bit more info.
 
 ##mVAM data
-Can be found in http://vam.wfp.org/sites/mvam_monitoring/ (click on Databank). 
+For mVAM we have aggregated data (data per province per month) and some raw survey data.
+### Aggregated data
+This can be found in http://vam.wfp.org/sites/mvam_monitoring/ (click on Databank). 
 Because mVAM is more recent, this just contains data from 2015 onwards. 
 
-See https://github.com/datamission/WFP/tree/master/Datasets/WFP-mVAM-CSI-FCS-Prices for more info.
+See https://github.com/datamission/WFP/tree/master/Datasets/WFP-mVAM-CSI-FCS-Prices for more info and an Excel sheet to visualize this data.
 
 ### Survey data
 
-Note that for the survey dataset you need to sign an NDA. The location of that dataset will only be given to you after you sign it. Ask an organiser for more info!
+Note that for the survey datasets you need to sign an NDA. The location of that dataset will only be given to you after you sign it. Ask an organiser for more info!
 
 ##Food prices
 
@@ -67,7 +65,7 @@ This data is used to issue alert when certain food prices spike. This is doen wi
 
 #Other datasets
 
-Other datasets might be useful, e.g. 
+Other datasets might be useful, e.g.:
 
 
 ## GDELT
