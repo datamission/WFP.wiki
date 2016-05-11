@@ -13,18 +13,18 @@ Due to the costliness of conducting surveys, WFP would like you to explore the p
 The following datasets are provided though teams are invited to use additional data sources:
 
 Yemen
-* WFP mVAM Household Voice survey August-April 2016
-* WFP Comprehensive Food Security Survey (CFSS) March-April 2014
+* WFP mVAM Household Voice survey August-April 2016 _Will be provided at event_
+* WFP Comprehensive Food Security Survey (CFSS) March-April 2014 _Will be provided at event_
 * [WFP Food Price Data March 2009 - March 2016](https://github.com/datamission/WFP/wiki/Datasets-wiki-page#food-prices)
-* FAO Food Price Data July 2015 -March 2016
-* DHS 2013
+* FAO Food Price Data July 2015 -March 2016 _Uploaded soon_
+* DHS 2013 _Uploaded soon_
 
 Sierra Leone
-* mVAM Household and Price SMS survey 
+* mVAM Household and Price SMS survey _Will be provided at event_
 * [WFP Food Price Data Aug 2012- May 2015 and market locations](https://github.com/datamission/WFP/wiki/Datasets-wiki-page#food-prices)
-* WFP CFSVA
-* FAO Food Price Data January 2013-May 2015
-* DHS 2013
+* WFP CFSVA _Will be provided at event_
+* FAO Food Price Data January 2013-May 2015 _Uploaded soon_
+* DHS 2013 _Uploaded soon_
  
 Note: If teams do not have enough time to develop a robust method to produce higher resolution estimates, WFP is very interested in knowing all the additional information that could come from combining mVAM datasets with other relevant datasets.
 
