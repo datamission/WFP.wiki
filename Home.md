@@ -12,8 +12,9 @@ General info about mVAM is in https://resources.vam.wfp.org/taxonomy/term/33 and
 
 Many acronyms are used in the WFP, see [list](https://github.com/datamission/WFP/wiki/List-of-Acronyms) for short explanation of some of them
 
-##Other pages
+##Datasets
 For the datasets, see [[Datasets page|Datasets wiki page]].
 
+##Business issues
 For the different issues to tackle, see page with info on [[business issues|Business issues wiki page]] the mVAM has.
 
