@@ -1,5 +1,7 @@
 This page contains for some relevant datasets the name, location, size, encoding, availability of an API, timescale, etc. Also contains links to scripts to read the datasets. 
 
+Note that some datasets (including those requiring the NDA) are given on a USB stick.
+
 # WFP Datasets
 
 Both VAM and mVAM collect data. 
@@ -46,7 +48,16 @@ See https://github.com/datamission/WFP/tree/master/Datasets/WFP-mVAM-CSI-FCS-Pri
 
 ### Survey data
 
-Note that for the survey datasets you need to sign an NDA. The location of that dataset will only be given to you after you sign it. Ask an organiser for more info!
+Note that for the survey datasets you need to sign an NDA. You will get it on a USB stick.
+
+We have survey data available for Sierra Leone and for Yemen.
+
+For Yemen there is:
+* CFSS data (from a Comprehensive Food Security Survey in 2014), see __USB__/Yemen/CFSS/. Results are in http://documents.wfp.org/stellent/groups/public/documents/ena/wfp269771.pdf.
+* mVAM data from 2015 onwards, see ), see __USB__/Yemen/mVAM/. See https://github.com/datamission/WFP/tree/master/Datasets/WFP-mVAM-Survey/Yemen for a script to read the Raw mVAM data for Yemen
+
+For Sierra Leone there is 
+* mVAM data from 2015 onwards, see __USB__/Sierra Leone/mVAM/
 
 ##Food prices
 
@@ -81,11 +92,6 @@ for each month from 2010 to 2016)
 * Columns requiring further explanation: None
 * Location of scripts: https://github.com/datamission/WFP/tree/master/Datasets/GDELT
 
-## IFPRI
-
-## Aid (e.g. IATI)
-
-
 ## FAO datasets
 
 FAO gathers a large number of datasets on food, agriculture, and trade. http://faostat3.fao.org/download/D/FS/E
@@ -117,3 +123,9 @@ http://basemaptutorial.readthedocs.io/en/latest/shapefile.html
 
 Likewise, in R:
 http://www.r-bloggers.com/shapefiles-in-r/
+
+## IATI
+IATI is a standard in which development agencies report their progress. Lots of data is available, ask an organizer for more info!
+
+## Other datasets
+See http://www.data4food.org/databases.html for links to more open datasets.
