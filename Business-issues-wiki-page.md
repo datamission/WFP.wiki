@@ -13,18 +13,16 @@ Due to the costliness of conducting surveys, WFP would like you to explore the p
 The following datasets are provided though teams are invited to use additional data sources:
 
 Yemen
-* WFP mVAM Household Voice survey August-April 2016 _Will be provided at event_
+* WFP mVAM Household Voice survey August-April 2016 _Will be provided at event_. Script to read this data is in https://github.com/datamission/WFP/tree/master/Datasets/WFP-mVAM-Survey/Yemen
 * WFP Comprehensive Food Security Survey (CFSS) March-April 2014 _Will be provided at event_
 * [WFP Food Price Data March 2009 - March 2016](https://github.com/datamission/WFP/wiki/Datasets-wiki-page#food-prices)
-* FAO Food Price Data July 2015 -March 2016 _Uploaded soon_
-* DHS 2013 _Uploaded soon_
+* FAO Food Price Data July 2015-March 2016 _Will be provided at event_
 
 Sierra Leone
-* mVAM Household and Price SMS survey _Will be provided at event_
-* [WFP Food Price Data Aug 2012- May 2015 and market locations](https://github.com/datamission/WFP/wiki/Datasets-wiki-page#food-prices)
+* mVAM Household and Price SMS survey _Will be provided at event_. Script to read this data is in https://github.com/datamission/WFP/tree/master/Datasets/WFP-mVAM-Survey/Sierra-Leone
+* WFP Food Price Data Aug 2012- May 2015 and market locations _Will be provided at event_
 * WFP CFSVA _Will be provided at event_
-* FAO Food Price Data January 2013-May 2015 _Uploaded soon_
-* DHS 2013 _Uploaded soon_
+* FAO Food Price Data January 2013-May 2015 _Will be provided at event_
  
 Note: If teams do not have enough time to develop a robust method to produce higher resolution estimates, WFP is very interested in knowing all the additional information that could come from combining mVAM datasets with other relevant datasets.
 
@@ -67,12 +65,6 @@ _Sampling Error and Survey Bias_
 * Rich and poor households might not provide answers consistent with each other.
  
 Participants are expected to take into account these limitations when dealing with challenges described above. In particular, _methods to test or improve the data quality will be particularly valued by the jury._
-
-# Hackathon guidelines
-
-Teams – Teams should consist of 3-4 people with diverse backgrounds.
-Who - If you have an idea for using World Food Program (WFP) data, want to contribute to WFP’s Zero Hunger mission, or just want to get familiar with the WFP then you can participate! All developers, statisticians, mathematicians, designers, data scientists, students, and citizens, are welcome to participate in the event.
-Code - All used code should be open sourced. It is possible to: 1) use existing open source code; 2) write new code just for the hackathon; 3) both.
 
 # Criteria to judge the project
 
