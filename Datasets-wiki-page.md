@@ -26,12 +26,13 @@ For Yemen there is:
 * mVAM data from 2015 onwards, see __USB__/Yemen/mVAM/. See https://github.com/datamission/WFP/tree/master/Datasets/WFP-mVAM-Survey/Yemen for a script to read the Raw mVAM data for Yemen.
 
 For Sierra Leone there is 
-* CFSVA (a comprehensive food security and vulnerability analysis) questionnaire from 2015. See __USB__/Yemen/Sierra Leone/. 
+* CFSVA (a comprehensive food security and vulnerability analysis) questionnaire from 2015. See __USB__/Sierra Leone/CFSVA/. 
 * mVAM data from 2015 onwards, see __USB__/Sierra Leone/mVAM/. See https://github.com/datamission/WFP/tree/master/Datasets/WFP-mVAM-Survey/Sierra-Leone for a script to read the Raw mVAM data for Sierra Leone.
 
 
 ##VAM data:
-The VAM website contains info per country. Luckily the info is aggregated to three big files, viz.:
+
+The VAM website contains info per country from 2009 onwards. Luckily the info is aggregated to three big files, viz.:
 
 ###Coping Strategy Index
 Contains info on the CSI per country per month, sometimes per province. *Note usually only
