@@ -8,6 +8,26 @@ Both VAM and mVAM collect data.
 
 Info about acronyms used is in the [list of acronyms](https://github.com/datamission/WFP/wiki/List-of-Acronyms). That page also contains more info about rCSI, FCS, etc.
 
+##mVAM data
+For mVAM we have aggregated data (data per province per month) and some raw survey data.
+### Aggregated data
+This can be found in http://vam.wfp.org/sites/mvam_monitoring/ (click on Databank). But in https://github.com/datamission/WFP/tree/master/Datasets/WFP-mVAM-CSI-FCS-Prices there is an Excel sheet with that data and it has also added visualisations.
+
+Because mVAM is more recent, this contains data from 2015 onwards. 
+
+### "Raw" survey data
+
+Note that for the survey datasets you need to sign an NDA. You will get it on a USB stick.
+
+We have survey data available for Sierra Leone and for Yemen.
+
+For Yemen there is:
+* CFSS data (from a Comprehensive Food Security Survey in 2014), see __USB__/Yemen/CFSS/. Results are in http://documents.wfp.org/stellent/groups/public/documents/ena/wfp269771.pdf.
+* mVAM data from 2015 onwards, see __USB__/Yemen/mVAM/. See https://github.com/datamission/WFP/tree/master/Datasets/WFP-mVAM-Survey/Yemen for a script to read the Raw mVAM data for Yemen.
+
+For Sierra Leone there is 
+* mVAM data from 2015 onwards, see __USB__/Sierra Leone/mVAM/
+
 ##VAM data:
 The VAM website contains info per country. Luckily the info is aggregated to three big files, viz.:
 
@@ -38,26 +58,6 @@ data on one month for each country.* See [here](https://github.com/datamission/W
 ### Income activities
 Not a very important dataset, contains info on who works in which sector in a country. See https://github.com/datamission/WFP/tree/master/Datasets/WFP-Income-Activies for a bit more info.
 
-##mVAM data
-For mVAM we have aggregated data (data per province per month) and some raw survey data.
-### Aggregated data
-This can be found in http://vam.wfp.org/sites/mvam_monitoring/ (click on Databank). 
-Because mVAM is more recent, this just contains data from 2015 onwards. 
-
-See https://github.com/datamission/WFP/tree/master/Datasets/WFP-mVAM-CSI-FCS-Prices for more info and an Excel sheet to visualize this data.
-
-### Survey data
-
-Note that for the survey datasets you need to sign an NDA. You will get it on a USB stick.
-
-We have survey data available for Sierra Leone and for Yemen.
-
-For Yemen there is:
-* CFSS data (from a Comprehensive Food Security Survey in 2014), see __USB__/Yemen/CFSS/. Results are in http://documents.wfp.org/stellent/groups/public/documents/ena/wfp269771.pdf.
-* mVAM data from 2015 onwards, see ), see __USB__/Yemen/mVAM/. See https://github.com/datamission/WFP/tree/master/Datasets/WFP-mVAM-Survey/Yemen for a script to read the Raw mVAM data for Yemen
-
-For Sierra Leone there is 
-* mVAM data from 2015 onwards, see __USB__/Sierra Leone/mVAM/
 
 ##Food prices
 
