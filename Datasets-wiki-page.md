@@ -27,6 +27,7 @@ For Yemen there is:
 
 For Sierra Leone there is 
 * mVAM data from 2015 onwards, see __USB__/Sierra Leone/mVAM/
+* CFSVA (a comprehensive food security and vulnerability analysis) questionnaire from 2015. Data will be provided later.
 
 ##VAM data:
 The VAM website contains info per country. Luckily the info is aggregated to three big files, viz.:
