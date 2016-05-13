@@ -80,6 +80,9 @@ This data is used to issue alert when certain food prices spike. This is doen wi
 
 Other datasets might be useful, e.g.:
 
+## CHIRPS (rainfall data)
+Climate Hazards Group InfraRed Precipitation with Station data (CHIRPS) is a 30+ year quasi-global rainfall dataset. The data is collected from satellite imagery and weather stations around the world. See http://chg.geog.ucsb.edu/data/chirps/index.html and http://chg-wiki.geog.ucsb.edu/wiki/CHIRPS_FAQ for more information.
+See https://github.com/datamission/WFP/tree/master/Datasets/CHIRPS for Python scripts to read it
 
 ## GDELT
 
