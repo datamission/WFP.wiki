@@ -23,11 +23,11 @@ We have survey data available for Sierra Leone and for Yemen.
 
 For Yemen there is:
 * CFSS data (from a Comprehensive Food Security Survey in 2014), see __USB__/Yemen/CFSS/. Results are in http://documents.wfp.org/stellent/groups/public/documents/ena/wfp269771.pdf.
-* mVAM data from 2015 onwards, see __USB__/Yemen/mVAM/. See https://github.com/datamission/WFP/tree/master/Datasets/WFP-mVAM-Survey/Yemen for a script to read the Raw mVAM data for Yemen.
+* mVAM data from 2015 onwards, see __USB__/Yemen/mVAM/. See https://github.com/datamission/WFP/tree/master/Datasets/WFP-mVAM-Survey/Yemen for a script to read the Raw mVAM data for Yemen. __USB__/Yemen/mVAM/__YEM_WFP_mVAM_RawData_Dictionnary.xlsx__ contains info about all columns in this dataset.
 
 For Sierra Leone there is 
 * CFSVA (a comprehensive food security and vulnerability analysis) questionnaire from 2015. See __USB__/Sierra Leone/CFSVA/. 
-* mVAM data from 2015 onwards, see __USB__/Sierra Leone/mVAM/. See https://github.com/datamission/WFP/tree/master/Datasets/WFP-mVAM-Survey/Sierra-Leone for a script to read the Raw mVAM data for Sierra Leone.
+* mVAM data from 2015 onwards, see __USB__/Sierra Leone/mVAM/. See https://github.com/datamission/WFP/tree/master/Datasets/WFP-mVAM-Survey/Sierra-Leone for a script to read the Raw mVAM data for Sierra Leone. __USB__/Yemen/mVAM/__YEM_WFP_mVAM_RawData_Dictionnary.xlsx__ contains info about some of the columns in this dataset. Other columns are explained in __USB__/Sierra Leone/mVAM/Data/mVAM_Ebola_datadictionary.xlsx.
 
 
 ##VAM data:
