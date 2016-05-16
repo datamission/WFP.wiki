@@ -1,4 +1,4 @@
-This wiki is for the Hackathon which will be held on the 14th of May in Amsterdam, see [link](http://www.datamission.nl/un-world-food-program-hackathon/).
+This wiki is for the Hackathon which was held on the 14th of May in Amsterdam, see [link](http://www.datamission.nl/un-world-food-program-hackathon/). Thanks to all the participants!
 
 Contains info about the datasets, the business issues and more!
 
